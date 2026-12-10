@@ -21,6 +21,81 @@ interface JobOpening {
 
 const OPENINGS: JobOpening[] = [
   {
+    id: "bl-telecaller",
+    title: "Business Loan Telecaller",
+    department: "Sales & Business Development",
+    location: "Vaishali, Ghaziabad (Work from Office)",
+    type: "Full-Time",
+    experience: "1+ Years",
+    compensation: "Competitive Fixed Salary + Monthly Login & Disbursement Incentives",
+    badge: "1 Opening • Actively Hiring",
+    description:
+      "Handle outbound and inbound calling for Unsecured & Secured Business Loans (MSME). Pitch loan offers to business owners, screen basic eligibility (turnover, vintage, ITR/GST, CIBIL), collect preliminary KYC & financial documents, and route qualified files for login and field follow-up.",
+    responsibilities: [
+      "Make daily outbound calls to MSME proprietors, traders, and business owners from company databases and inbound web leads.",
+      "Pitch Business Loan, Working Capital, and Overdraft products clearly, explaining ROI, tenure, processing fees, and eligibility criteria.",
+      "Pre-qualify applicants by checking business vintage, monthly turnover, GST/ITR availability, and existing loan obligations.",
+      "Follow up via phone and WhatsApp to collect initial documents (KYC, 12-month Bank Statements, ITR, GST certificate) and hand over qualified leads to Field Sales / Operations.",
+      "Maintain accurate daily call logs, lead dispositions, and follow-up schedules in CRM/Excel to consistently meet monthly login targets.",
+    ],
+    requirements: [
+      "Minimum 1+ year of proven experience in Business Loan / MSME Loan / Personal Loan telecalling with an NBFC, Bank, Fintech, or DSA.",
+      "Strong verbal communication in Hindi and conversational English with confident objection-handling and persuasion skills.",
+      "Working knowledge of MSME loan eligibility parameters (ITR, GST, banking surrogate, and CIBIL score).",
+      "Proficiency in MS Excel / Google Sheets, WhatsApp Business, and CRM call tracking; minimum 12th pass (Graduate preferred).",
+    ],
+  },
+  {
+    id: "bl-field-sales",
+    title: "Business Loan Field Sales Executive",
+    department: "Sales & Business Development",
+    location: "Delhi-NCR / Vaishali, Ghaziabad (Field Role)",
+    type: "Full-Time",
+    experience: "1+ Years",
+    compensation: "Fixed Salary + Conveyance Allowance + Uncapped Disbursement Incentives",
+    badge: "1 Opening • Actively Hiring",
+    description:
+      "Drive Business Loan sourcing across Delhi-NCR through direct market visits, MSME catchment mapping, and DSA/connector relationships. Meet business owners on-site, conduct preliminary business verification, collect financial documents, and coordinate with the login desk through final disbursement.",
+    responsibilities: [
+      "Source Business Loan and MSME Working Capital files through direct open-market visits (traders, manufacturers, retailers, SMEs) and local connector/DSA networks.",
+      "Conduct on-site Personal Discussions (PD) at client offices or shops, verify business setup and vintage, and explain bank/NBFC loan terms transparently.",
+      "Collect complete KYC, GST returns, ITRs, audited financials, and 12-month bank statements directly from clients for rapid file login.",
+      "Coordinate closely with the Operations Login desk and partner bank Relationship Managers to clear queries and achieve monthly disbursement targets.",
+      "Maintain daily field visit reports, pipeline trackers, and build referral relationships with CAs, accountants, and local merchants.",
+    ],
+    requirements: [
+      "Minimum 1+ year of hands-on field sales experience in Business Loans, MSME Lending, or Working Capital with a Bank, NBFC, or DSA.",
+      "Strong local market knowledge of Delhi-NCR / Ghaziabad business hubs and proven ability to source and close SME loan files independently.",
+      "Must possess a two-wheeler with a valid driving license and smartphone for daily field travel across Delhi-NCR.",
+      "Graduate (any stream) preferred with strong negotiation, relationship-building, and target-achievement mindset.",
+    ],
+  },
+  {
+    id: "bl-operation-login",
+    title: "Operation Login Executive (Business Loan)",
+    department: "Operations & Leadership",
+    location: "Vaishali, Ghaziabad (Work from Office)",
+    type: "Full-Time",
+    experience: "1+ Years",
+    compensation: "Competitive Fixed Salary + File Disbursement Bonus",
+    badge: "1 Opening • Actively Hiring",
+    description:
+      "Manage end-to-end backend file scrutiny, multi-bank/NBFC portal logins, and credit query resolution exclusively for Business Loan applications. Serve as the operational bridge between our sales team, applicants, and 50+ partner lenders to ensure fast sanctions and zero-error disbursements.",
+    responsibilities: [
+      "Scrutinize pre-login Business Loan dockets (KYC, business proof, 2–3 years ITR, Computation, Balance Sheet, GST returns, and 12-month Bank Statements) to ensure lender-policy fit.",
+      "Evaluate preliminary eligibility indicators including banking turnover, Average Bank Balance (ABB), EMI bounce trends, and CIBIL/credit bureau reports.",
+      "Log in Business Loan files accurately across partner Bank and NBFC LOS portals and track real-time status from Login to Sanction and Disbursement.",
+      "Coordinate proactively with bank Credit Managers and internal sales/telecalling teams to resolve credit discrepancies, PD queries, and PDD (Pre-Disbursement Documentation) within strict TAT.",
+      "Maintain daily MIS trackers in MS Excel / Google Sheets for login counts, pending queries, sanction letters, NACH/e-sign status, and disbursement payouts.",
+    ],
+    requirements: [
+      "Minimum 1+ year of dedicated backend experience in Business Loan / MSME Loan login operations at a DSA, NBFC, or Bank.",
+      "Hands-on familiarity with multiple Bank/NBFC LOS portals, financial document scrutiny (ITR, GST, Bank Statement analysis), and eligibility calculation.",
+      "Strong proficiency in MS Excel (VLOOKUP, Pivot Tables, MIS reporting), PDF compilation, and email coordination.",
+      "Graduate (B.Com / BBA / Finance preferred) with sharp attention to detail and ability to handle multiple active files under tight TAT.",
+    ],
+  },
+  {
     id: "sales-executive",
     title: "Sales Executive (Loan Advisory & Direct Sales)",
     department: "Sales & Business Development",
@@ -255,7 +330,7 @@ export default function CareersPage() {
         badgeIcon="groups"
         title="Build Your Career in"
         highlightText="Financial Loan Advisory"
-        subtitle="Join Shreem Finserv — India's trusted multi-bank loan marketplace headquartered in Vaishali, Ghaziabad. We are actively hiring sales leaders, Tally financial specialists, and operations heads to power our next phase of growth."
+        subtitle="Join Shreem Finserv — India's trusted multi-bank loan marketplace headquartered in Vaishali, Ghaziabad. We are actively hiring Business Loan Telecallers, Field Sales Executives, Operations Login Specialists, Tally experts, and leadership talent."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Company" },
@@ -342,7 +417,7 @@ export default function CareersPage() {
                 Explore Available Roles ({filteredOpenings.length})
               </h2>
               <p className="text-slate-500 text-xs sm:text-sm mt-1">
-                We are actively looking for talent in Sales, Tally Software Solutions, Operations, and Underwriting.
+                We are actively hiring for Business Loan Telecalling, Field Sales, Loan Login Operations, Tally Solutions, and Underwriting.
               </p>
             </div>
 
@@ -611,11 +686,12 @@ export default function CareersPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="text-xs font-bold text-slate-700 block mb-1">
-                    Total Relevant Experience
+                    Total Relevant Experience (Min. 1+ Years) *
                   </label>
                   <input
                     type="text"
-                    placeholder="e.g. 2.5 Years in Loan Sales / Tally / Operations"
+                    required
+                    placeholder="e.g. 1.5 Years in Business Loan / Sales / Login Ops / Tally"
                     value={formData.experience}
                     onChange={(e) => setFormData({ ...formData, experience: e.target.value })}
                     className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#0B309A]/30"
@@ -641,7 +717,7 @@ export default function CareersPage() {
                 </label>
                 <textarea
                   rows={3}
-                  placeholder="Tell us about your past monthly loan disbursement achievements, software sales track record, or why you'd like to join Shreem Finserv..."
+                  placeholder="Mention your past NBFC/Bank/DSA experience, Business Loan login or disbursement track record, or why you'd like to join Shreem Finserv..."
                   value={formData.notes}
                   onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
                   className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#0B309A]/30"
